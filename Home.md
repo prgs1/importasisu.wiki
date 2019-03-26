@@ -32,5 +32,5 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 [6]: https://raw.githubusercontent.com/prgs1/importasisu/master/Identidade_Visual/logo.png
 [7]: https://www.desenvolvimentoagil.com.br/scrum/
 [8]: https://github.com/prgs1/importasisu
-[9]: (https://trello.com/b/TWBTN3HA/importasisu-sge-gpn-pgp
+[9]: https://trello.com/b/TWBTN3HA/importasisu-sge-gpn-pgp
 [10]: https://pt.wikipedia.org/wiki/Discord
