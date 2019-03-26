@@ -3,6 +3,8 @@
 
 # Home
 
+![Logo da empresa][6]
+
 Bem-vindo à Wiki do *importaSiSU*!
 
 O *importaSiSU* é uma ferramenta de integração entre o SiSU e o SIGAA.
@@ -15,7 +17,12 @@ O objetivo deste projeto é gerar um plano de implantação, com foco em uma sol
 
 Atualmente, segundo o cliente, existe um grande gasto de trabalho na integração dos dados do SiSU (providos pelo Ministério da Educação) com o atual sistema de matrículas da UFPE, o SIG@. E visando evitar esse gasto de trabalho após a implantação do novo sistema, o SIGAA, se faz necessário planos para a implantação de uma ferramenta que otimize/automatize esse processo.
 
-![Logo da empresa][6]
+## Ferramentas utilizadas no desenvolvimento do projeto:
+
+- [Scrum - Framework][7]
+- [Github - Repositório de Artefatos][8]
+- [Trello - Gerenciamento de Tarefas][9]
+- [Discord - Comunicação][10]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Sobre/
 [2]: https://github.com/prgs1/importasisu/wiki/Equipe/
@@ -23,3 +30,7 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 [4]: https://github.com/prgs1/importasisu/wiki/PGP/
 [5]: https://github.com/prgs1/importasisu/wiki/GPN/
 [6]: https://raw.githubusercontent.com/prgs1/importasisu/master/Identidade_Visual/logo.png
+[7]: https://www.desenvolvimentoagil.com.br/scrum/
+[8]: https://github.com/prgs1/importasisu
+[9]: (https://trello.com/b/TWBTN3HA/importasisu-sge-gpn-pgp
+[10]: https://pt.wikipedia.org/wiki/Discord
