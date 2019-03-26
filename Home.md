@@ -17,7 +17,7 @@ O objetivo deste projeto é gerar um plano de implantação, com foco em uma sol
 
 Atualmente, segundo o cliente, existe um grande gasto de trabalho na integração dos dados do SiSU (providos pelo Ministério da Educação) com o atual sistema de matrículas da UFPE, o SIG@. E visando evitar esse gasto de trabalho após a implantação do novo sistema, o SIGAA, se faz necessário planos para a implantação de uma ferramenta que otimize/automatize esse processo.
 
-## Ferramentas utilizadas no desenvolvimento do projeto:
+## Ferramentas utilizadas no desenvolvimento do projeto
 
 - [Scrum - Framework][7]
 - [Github - Repositório de Artefatos][8]
