@@ -23,6 +23,7 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 - [Github - Repositório de Artefatos][8]
 - [Trello - Gerenciamento de Tarefas][9]
 - [Discord - Comunicação][10]
+- [Java - Desenvolvimento][11]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Sobre/
 [2]: https://github.com/prgs1/importasisu/wiki/Equipe/
@@ -34,3 +35,4 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 [8]: https://github.com/prgs1/importasisu
 [9]: https://trello.com/b/TWBTN3HA/importasisu-sge-gpn-pgp
 [10]: https://pt.wikipedia.org/wiki/Discord
+[11]: https://en.wikipedia.org/wiki/Java_(programming_language)
