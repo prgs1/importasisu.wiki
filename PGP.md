@@ -18,6 +18,7 @@
     * [Mindmap - Gerente de Projeto][12]
     * [Mindmap - Iniciando um Projeto][13]
     * [Mindmap - Gerência de Escopo][15]
+    * [Mindmap - Gerencia de RH, Stakeholders e Comunicação][16]
 
 * PM Canvas
     * [PM Canvas - Curso na Alemanha][14]
@@ -37,3 +38,4 @@
 [13]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_03.pdf
 [14]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/PM%20Canvas%20-%20Curso%20na%20Alemanha!.pdf
 [15]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_04.pdf
+[16]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_05.pdf
