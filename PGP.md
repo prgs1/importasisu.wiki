@@ -10,6 +10,12 @@
 
 * Segunda
     * [Plano de Comunicação][10]
+    * [1° Status Report][17]
+        * [Slide da apresentação][18]
+    * [Declaração de Escopo][19]
+    * [Matriz RACI][20]
+    * [Plano de Comunicação][21]
+    * [Plano de RH][22]
 
 ## Exercícios:
 
@@ -39,3 +45,9 @@
 [14]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/PM%20Canvas%20-%20Curso%20na%20Alemanha!.pdf
 [15]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_04.pdf
 [16]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_05.pdf
+[17]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/1_Status_Report.pdf
+[18]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Apresentacao_1_Status_Report.pdf
+[19]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Declara%C3%A7%C3%A3o_de_Escopo.pdf
+[20]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Matriz_RACI.pdf
+[21]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_Comunica%C3%A7%C3%A3o.pdf
+[22]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_RH.pdf
