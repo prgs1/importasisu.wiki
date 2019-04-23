@@ -2,7 +2,13 @@
 |----|----|----|----|----|
 # Sistema de Gestão Empresarial
 
-[Apresentação do Kick-off][6]
+## Ciclos:
+* Primeiro
+    * [Apresentação do Kick-off][6]
+
+* Segundo
+    * [1° Status Report][7]
+        * [Slide da apresentação][8]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Home/
 [2]: https://github.com/prgs1/importasisu/wiki/Sobre/
@@ -10,3 +16,5 @@
 [4]: https://github.com/prgs1/importasisu/wiki/PGP/
 [5]: https://github.com/prgs1/importasisu/wiki/GPN/
 [6]: https://github.com/prgs1/importasisu/blob/master/Entregas/SGE/Ciclo_1/Apresentacao_Kickoff.pdf
+[7]: https://github.com/prgs1/importasisu/blob/master/Entregas/SGE/Ciclo_2/1_Status_Report.pdf
+[8]: https://github.com/prgs1/importasisu/blob/master/Entregas/SGE/Ciclo_2/Apresentacao_1_Status_Report.pdf
