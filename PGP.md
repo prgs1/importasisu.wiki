@@ -24,7 +24,8 @@
     * [Mindmap - Gerente de Projeto][12]
     * [Mindmap - Iniciando um Projeto][13]
     * [Mindmap - Gerência de Escopo][15]
-    * [Mindmap - Gerencia de RH, Stakeholders e Comunicação][16]
+    * [Mindmap - Gerência de RH, Stakeholders e Comunicação][16]
+    * [Mindmap - Gerência de Custos][23]
 
 * PM Canvas
     * [PM Canvas - Curso na Alemanha][14]
@@ -51,3 +52,4 @@
 [20]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Matriz_RACI.pdf
 [21]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_Comunica%C3%A7%C3%A3o.pdf
 [22]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_RH.pdf
+[23]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_06.pdf
