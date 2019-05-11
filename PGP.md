@@ -26,6 +26,7 @@
     * [Mindmap - Gerência de Escopo][15]
     * [Mindmap - Gerência de RH, Stakeholders e Comunicação][16]
     * [Mindmap - Gerência de Custos][23]
+    * [Mindmap - Gerência de Risco][24]
 
 * PM Canvas
     * [PM Canvas - Curso na Alemanha][14]
@@ -53,3 +54,4 @@
 [21]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_Comunica%C3%A7%C3%A3o.pdf
 [22]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_RH.pdf
 [23]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_06.pdf
+[24]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_07.pdf
