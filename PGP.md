@@ -17,6 +17,13 @@
     * [Plano de Comunicação][21]
     * [Plano de RH][22]
 
+* Terceira
+    * [Cronograma][26]
+    * [2° Status Report][25]
+    * [EAP][27]
+    * [Plano de Gerenciamento de Cronograma][28]
+    * [Plano de Gerenciamento de Escopo][29]
+
 ## Exercícios:
 
 * Mindmap
@@ -55,3 +62,8 @@
 [22]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_02/Plano_de_RH.pdf
 [23]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_06.pdf
 [24]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_07.pdf
+[25]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Apresenta%C3%A7%C3%A3o_do_2_Status_Report.pdf
+[26]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Cronograma.pdf
+[27]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/EAP.png
+[28]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Cronograma.pdf
+[29]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Escopo.pdf
