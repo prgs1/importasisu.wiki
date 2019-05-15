@@ -23,6 +23,7 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 - [Github - Repositório de Artefatos][8]
 - [Trello - Gerenciamento de Tarefas][9]
 - [Discord - Comunicação][10]
+- Bizagi Modeler - Modelagem
 
 [1]: https://github.com/prgs1/importasisu/wiki/Sobre/
 [2]: https://github.com/prgs1/importasisu/wiki/Equipe/
