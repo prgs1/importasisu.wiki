@@ -8,11 +8,13 @@
         * [Preenchimento de vagas e reclassificação][8]
         * [Processo de formação do cadastro de reserva e preenchimento de vagas restantes][9]
         * [Processo de recebimento dos documentos de matrícula][10]
-    * [Modelagem de processo][11]
+    * [Modelagem de processo v1][11]
+
 
 * Segunda
     * [Diagrama Espinha de Peixe][12]
     * [Modelo de razão estratégica][13]
+    * [Modelagem de processo v2][14]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Home/
 [2]: https://github.com/prgs1/importasisu/wiki/Sobre/
@@ -27,3 +29,4 @@
 [11]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%201/GPN%20-%20Documento%20v1.pdf
 [12]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%202/Diagrama%20Espinha%20de%20Peixe.png
 [13]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%202/Modelo%20de%20raz%C3%A3o%20estrat%C3%A9gica.png
+[14]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%202/GPN%20-%20Documento%20v2.pdf
