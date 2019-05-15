@@ -1,4 +1,4 @@
-|[Home][1]|[Equipe][2]|[SGE][3]|[PGP][4]|[GPN][5]|
+|[Home][1]|[Sobre][2]|[Equipe][3]|[SGE][4]|[PGP][5]|
 |----|----|----|----|----|
 # [Gestão de Processos de Negócio][6]
 
@@ -15,10 +15,10 @@
     * [Modelo de razão estratégica][13]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Home/
-[2]: https://github.com/prgs1/importasisu/wiki/Equipe/
-[3]: https://github.com/prgs1/importasisu/wiki/SGE/
-[4]: https://github.com/prgs1/importasisu/wiki/PGP/
-[5]: https://github.com/prgs1/importasisu/wiki/GPN/
+[2]: https://github.com/prgs1/importasisu/wiki/Sobre/
+[3]: https://github.com/prgs1/importasisu/wiki/Equipe/
+[4]: https://github.com/prgs1/importasisu/wiki/SGE/
+[5]: https://github.com/prgs1/importasisu/wiki/PGP/
 [6]: https://sites.google.com/site/gpnif978/home/
 [7]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%201/Modelagem%20em%20BPMN%20do%20AS-IS%20do%20processo%20de%20matr%C3%ADcula.png
 [8]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega%201/Preenchimento%20de%20vagas%20e%20reclassifica%C3%A7%C3%A3o.png
