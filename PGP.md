@@ -34,6 +34,7 @@
     * [Mindmap - Gerência de RH, Stakeholders e Comunicação][16]
     * [Mindmap - Gerência de Custos][23]
     * [Mindmap - Gerência de Risco][24]
+    * [Mindmap - Gerência de Qualidade][30]
 
 * PM Canvas
     * [PM Canvas - Curso na Alemanha][14]
@@ -67,3 +68,4 @@
 [27]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/EAP.png
 [28]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Cronograma.pdf
 [29]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Escopo.pdf
+[30]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_08.pdf
