@@ -35,6 +35,9 @@
     * [Mindmap - Gerência de Custos][23]
     * [Mindmap - Gerência de Risco][24]
     * [Mindmap - Gerência de Qualidade][30]
+    * [Mindmap - Gerência de Aquisições][31]
+    * [Mindmap - Gerenciamento de Programa e de Portfólio & Escritório de Projetos][32]
+
 
 * PM Canvas
     * [PM Canvas - Curso na Alemanha][14]
@@ -69,3 +72,5 @@
 [28]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Cronograma.pdf
 [29]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_03/Plano_de_Gerenciamento_de_Escopo.pdf
 [30]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_08.pdf
+[31]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_09.pdf
+[32]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_10.pdf
