@@ -24,6 +24,8 @@
 	* [Modelo de razão estratégica][19]
 	* [Indicadores do Processo][20]
 	* [Modelo de processo v3][21]
+	
+* Apresentação (AS-IS/TO-BE), com BPMN, i* e Ishikawa [22]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Home/
 [2]: https://github.com/prgs1/importasisu/wiki/Sobre/
@@ -46,3 +48,4 @@
 [19]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/iStar_(TO-BE)/Modelo_de_razao_estrategica.png
 [20]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/Indicadores/Indicadores_de_Desempenho.pdf
 [21]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/Documento_v3.pdf
+[22]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Apresentacao_Final.pdf
