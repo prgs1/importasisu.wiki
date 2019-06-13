@@ -39,7 +39,7 @@
 [12]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_2/Ishikawa_(AS-IS)/Diagrama_Espinha_de_Peixe.png
 [13]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_2/iStar_(AS-IS)/Modelo_de_razao_estrategica.png
 [14]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_2/GPN_-_Documento_v2.pdf
-[15]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/BPMN_(TO-BE)/Modelagem_em_BPMN_do_TO_BE_do_processo_de_matricula.png
+[15]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/BPMN_(TO-BE)/Modelagem_em_BPMN_do_TO-BE_do_processo_de_matricula.png
 [16]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/BPMN_(TO-BE)/Processo_de_realizacao_de_matricula.png
 [17]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/BPMN_(TO-BE)/Formacao_de_cadastro_reserva_e_preenchimento_de_vagas_restantes.png
 [18]: https://github.com/prgs1/importasisu/blob/master/Entregas/GPN/Entrega_3/BPMN_(TO-BE)/Preenchimento_de_vagas_e_reclassificacao.png
