@@ -25,7 +25,7 @@
 	* [Indicadores do Processo][20]
 	* [Modelo de processo v3][21]
 	
-* [Apresentação (AS-IS/TO-BE), com BPMN, i* e Ishikawa] [22]
+* [Apresentação (AS-IS/TO-BE), com BPMN, i* e Ishikawa][22]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Home/
 [2]: https://github.com/prgs1/importasisu/wiki/Sobre/
