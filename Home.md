@@ -23,7 +23,8 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 - [Github - Repositório de Artefatos][8]
 - [Trello - Gerenciamento de Tarefas][9]
 - [Discord - Comunicação][10]
-- Bizagi Modeler - Modelagem
+- [Bizagi Modeler - Modelagem BPMN][11]
+- [piStar - Modelagem i*][12]
 
 [1]: https://github.com/prgs1/importasisu/wiki/Sobre/
 [2]: https://github.com/prgs1/importasisu/wiki/Equipe/
@@ -35,3 +36,5 @@ Atualmente, segundo o cliente, existe um grande gasto de trabalho na integraçã
 [8]: https://github.com/prgs1/importasisu
 [9]: https://trello.com/b/TWBTN3HA/importasisu-sge-gpn-pgp
 [10]: https://pt.wikipedia.org/wiki/Discord
+[11]: https://bizagi.sharefile.com
+[12]: https://www.cin.ufpe.br/~jhcp/pistar/
