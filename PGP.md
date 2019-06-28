@@ -24,6 +24,16 @@
     * [Plano de Gerenciamento de Cronograma][28]
     * [Plano de Gerenciamento de Escopo][29]
 
+* Quarta
+    * [Plano de Gerenciamento de Custos][35]
+    * [Plano de Garantia da Qualidade][36]
+    * [Plano de Controle da Qualidade][37]
+    * [Plano de Gerenciamento de Riscos][38]
+    * [Relatório de Orçamento][39]
+    * [Termo de Encerramento do Projeto][40]
+    * [Lições Aprendidas][41]
+    * [Apresentação Final][42]
+
 ## Exercícios:
 
 * Mindmap
@@ -77,3 +87,11 @@
 [32]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_10.pdf
 [33]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_11.pdf
 [34]: https://github.com/prgs1/importasisu/blob/master/Exercicios/PGP/Mindmap_12.pdf
+[35]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Plano%20de%20Gerenciamento%20de%20Custos.docx
+[36]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Plano%20de%20Garantia%20da%20Qualidade.docx
+[37]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Plano%20de%20Controle%20da%20Qualidade.docx
+[38]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Plano%20de%20Gerenciamento%20de%20Riscos.docx
+[39]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Relat%C3%B3rio%20de%20Or%C3%A7amento.docx
+[40]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Termo%20de%20Encerramento%20do%20Projeto.docx
+[41]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BPGP%5D%20Li%C3%A7%C3%B5es%20Aprendidas_.docx
+[42]: https://github.com/prgs1/importasisu/blob/master/Entregas/PGP/Entrega_04/%5BSGE_PGP%5D%20Apresenta%C3%A7%C3%A3o%20Final.pptx
